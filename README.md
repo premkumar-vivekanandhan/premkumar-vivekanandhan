@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**premkumar-vivekanandhan/premkumar-vivekanandhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Premkumar 👋
 
-Here are some ideas to get you started:
+### Frontend Developer | React.js Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science graduate passionate about building responsive and user-friendly web applications.
+
+- 🎓 B.Sc Computer Science – 2026 Graduate
+- 💻 Currently focusing on React.js Development
+- 🌱 Learning API Integration and improving my JavaScript skills
+- 🚀 Interested in Frontend Development opportunities
+- 📍 Salem, Tamil Nadu, India
+
+### 🛠️ Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Bootstrap
+- MySQL
+
+### 🚀 My Projects
+
+**1. Funngro Website**
+- React-based responsive website.
+- [Live Demo](https://earnest-gumption-d79f9c.netlify.app/)
+- [GitHub](https://github.com/premkumar-vivekanandhan/funngro-website)
+
+**2. Student Registration & Login System**
+- Form validation and LocalStorage integration using JavaScript.
+- [Live Demo](https://charming-empanada-b951d1.netlify.app/)
+- [GitHub](https://github.com/premkumar-vivekanandhan/Form-Validation-Using-Js)
+
+### 🌐 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/premkumar-vivekanandhan-3460a0346)
+- [Portfolio](https://soft-tarsier-ad2f00.netlify.app/)
+- [GitHub](https://github.com/premkumar-vivekanandhan)
+
+---
+⭐ Thanks for visiting my profile!
